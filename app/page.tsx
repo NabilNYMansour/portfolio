@@ -303,4 +303,10 @@ const PROJECTS = [
       "A Unity demo that showcases a randomly generated voxel terrain based on Minecraft",
     link: "https://github.com/NabilNYMansour/Voxel-Terrain",
   },
+  {
+    title: "SimpleTon",
+    description:
+      "A CPU designed from scratch in Logisim, with a central register connecting the register set, ALU, and memory",
+    link: "https://github.com/NabilNYMansour/SimpleTon",
+  },
 ]
