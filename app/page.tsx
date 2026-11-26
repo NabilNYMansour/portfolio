@@ -210,7 +210,7 @@ const CONTACTS = [
 const PROJECTS = [
   {
     title: "Neuro Gambit 2",
-    description: "A chessbot trained on Lichess data using a custom recurrent transformer model.",
+    description: "A chessbot trained on Lichess data using a custom looped transformer model.",
     link: "https://github.com/NabilNYMansour/neuro-gambit-2",
   },
   {
