@@ -228,7 +228,7 @@ const PROJECTS = [
     title: "QRCodeer",
     description:
       "A simple and easy-to-use free QR code generator. No account needed",
-    link: "https://www.qrcodeer.dev/",
+    link: "https://qrcodeer.nabilmansour.com/",
   },
   {
     title: "SECRETeer",
